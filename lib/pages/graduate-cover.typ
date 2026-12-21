@@ -17,6 +17,7 @@
     "author",
     "author-en",
     "supervisor",
+    "co-supervisor",
     "supervisor-en",
   )
 
@@ -75,15 +76,21 @@
 
     v(33pt)
 
+    let has-co-supervisor = "co-supervisor" in info and info.co-supervisor != none
+    let supervisor-outer-display = if anonymous {
+      anonymous-text("supervisor", "")
+    } else if has-co-supervisor {
+      info.supervisor.intersperse(" ").sum() + "、" + info.co-supervisor.intersperse(" ").sum()
+    } else {
+      info.supervisor.intersperse("  ").sum()
+    }
+
     text(zh(3), weight: "bold")[
       #table(
         columns: (3.59cm, 9cm),
         rows: (1cm,),
         ..info-row(char-space(major-label), info.major),
-        ..info-row([#char-space("指导教师")], anonymous-text(
-          "supervisor",
-          info.supervisor.intersperse("  ").sum(),
-        )),
+        ..info-row([#char-space("指导教师")], supervisor-outer-display),
         ..info-row([#char-space("培养单位")], info.department),
         ..info-row([#char-space("申请日期")], datetime-display(info.submit-date)),
       )
@@ -113,7 +120,18 @@
 
     let author-name = info.author
     let supervisor-name = info.supervisor.at(0)
-    let max-name-len = calc.max(author-name.clusters().len(), supervisor-name.clusters().len())
+    let has-co-supervisor = "co-supervisor" in info and info.co-supervisor != none
+    let co-supervisor-name = if has-co-supervisor { info.co-supervisor.at(0) } else { "" }
+    let supervisor-inner-text = if has-co-supervisor {
+      supervisor-name + "、" + co-supervisor-name
+    } else {
+      supervisor-name
+    }
+    let max-name-len = if has-co-supervisor {
+      author-name.clusters().len()
+    } else {
+      calc.max(author-name.clusters().len(), supervisor-name.clusters().len())
+    }
     let name-width = max-name-len * 1em
 
     v(94pt)
@@ -123,14 +141,23 @@
         let info-column-width = calc.max(
           5cm,
           measure(text(zh(3), info.major)).width,
+          measure(text(zh(3), supervisor-inner-text)).width,
         )
+
+        let supervisor-inner-display = if anonymous {
+          anonymous-text("supervisor", supervisor-inner-text)
+        } else if has-co-supervisor {
+          supervisor-inner-text
+        } else {
+          distribute(width: name-width, supervisor-name)
+        }
 
         table(
           columns: (3.59cm, info-column-width),
           rows: 1.2cm,
           ..info-row([#major-label:], info.major),
           ..info-row([#distribute[作者]:], anonymous-text("author", distribute(width: name-width, author-name))),
-          ..info-row([指导教师:], anonymous-text("supervisor", distribute(width: name-width, supervisor-name))),
+          ..info-row([指导教师:], supervisor-inner-display),
         )
       }
 
