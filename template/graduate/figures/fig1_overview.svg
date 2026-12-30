@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/>
+  </marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#5C7699"/>
+  </marker>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#688B74"/>
+  </marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#A98467"/>
+  </marker>
+  <marker id="arrow-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#847391"/>
+  </marker>
+</defs>
+<rect width="960" height="620" fill="#FFFFFF"/>
+<rect x="10" y="10" width="940" height="600" rx="12" ry="12" fill="#FAFBFD" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="120" y="22" width="720" height="56" rx="10" ry="10" fill="#334155" stroke="#334155" stroke-width="1.5"/>
+<text x="480.0" y="46.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="15.5" font-weight="bold" fill="#FFFFFF">基于语义表征约束的语音增强与分离方法体系</text>
+<text x="480.0" y="61.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF">以自监督模型与语音语言模型的高层语义表征为主线，推动语音前端从低层声学映射迈向语义约束建模</text>
+<rect x="24" y="96" width="912" height="72" rx="8" ry="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.0" stroke-dasharray="4,3"/>
+<rect x="24" y="96" width="42" height="72" rx="8" ry="8" fill="#334155" stroke="#334155" stroke-width="1.0"/>
+<text x="45.0" y="127.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF">研究</text>
+<text x="45.0" y="144.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="normal" fill="#FFFFFF">方向</text>
+<rect x="24" y="178" width="912" height="76" rx="8" ry="8" fill="#FEF8F6" stroke="#CBD5E1" stroke-width="1.0" stroke-dasharray="4,3"/>
+<rect x="24" y="178" width="42" height="76" rx="8" ry="8" fill="#847391" stroke="#847391" stroke-width="1.0"/>
+<text x="45.0" y="211.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF">核心</text>
+<text x="45.0" y="228.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="normal" fill="#FFFFFF">挑战</text>
+<rect x="24" y="264" width="912" height="198" rx="8" ry="8" fill="#F4F9FD" stroke="#CBD5E1" stroke-width="1.0" stroke-dasharray="4,3"/>
+<rect x="24" y="264" width="42" height="198" rx="8" ry="8" fill="#5C7699" stroke="#5C7699" stroke-width="1.0"/>
+<text x="45.0" y="358.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF">关键</text>
+<text x="45.0" y="375.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="normal" fill="#FFFFFF">技术</text>
+<rect x="24" y="472" width="912" height="68" rx="8" ry="8" fill="#F2FBF9" stroke="#CBD5E1" stroke-width="1.0" stroke-dasharray="4,3"/>
+<rect x="24" y="472" width="42" height="68" rx="8" ry="8" fill="#688B74" stroke="#688B74" stroke-width="1.0"/>
+<text x="45.0" y="501.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF">实验</text>
+<text x="45.0" y="518.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="normal" fill="#FFFFFF">成效</text>
+<path d="M 480 78 L 480 88" fill="none" stroke="#334155" stroke-width="1.6"/>
+<path d="M 209 88 L 797 88" fill="none" stroke="#334155" stroke-width="1.6"/>
+<line x1="209.0" y1="88.0" x2="209.0" y2="102.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="503.0" y1="88.0" x2="503.0" y2="102.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="797.0" y1="88.0" x2="797.0" y2="102.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="78" y="104" width="262" height="56" rx="8" ry="8" fill="#E8EEF5" stroke="#5C7699" stroke-width="1.6"/>
+<text x="209.0" y="128.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="bold" fill="#334155">超轻量级声学回声消除 (EchoFree)</text>
+<text x="209.0" y="143.0" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.8" font-weight="normal" fill="#334155">层面一：训练期隐式语义表征约束</text>
+<rect x="372" y="104" width="262" height="56" rx="8" ry="8" fill="#EBF2ED" stroke="#688B74" stroke-width="1.6"/>
+<text x="503.0" y="128.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="bold" fill="#334155">生成式通用语音增强 (SenSE)</text>
+<text x="503.0" y="143.0" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.8" font-weight="normal" fill="#334155">层面二：生成过程显式语义先验引导</text>
+<rect x="666" y="104" width="262" height="56" rx="8" ry="8" fill="#F5EFE8" stroke="#A98467" stroke-width="1.6"/>
+<text x="797.0" y="128.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="bold" fill="#334155">长对话语音分离与识别联合优化</text>
+<text x="797.0" y="143.0" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.8" font-weight="normal" fill="#334155">层面三：识别端语义反馈联合优化</text>
+<line x1="340.0" y1="132.0" x2="370.0" y2="132.0" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="355.0" y="122.0" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#334155">隐→显</text>
+<line x1="634.0" y1="132.0" x2="664.0" y2="132.0" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="649.0" y="122.0" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.5" font-weight="bold" font-style="normal" fill="#334155">增→分</text>
+<rect x="78" y="186" width="262" height="60" rx="7" ry="7" fill="#FFFFFF" stroke="#847391" stroke-width="1.1"/>
+<text x="88.0" y="203.0" text-anchor="start" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#263238">• 端侧芯片算力与低延迟严格受限</text>
+<text x="88.0" y="220.0" text-anchor="start" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#263238">• 小容量网络难兼顾非线性回声抑制</text>
+<text x="88.0" y="237.0" text-anchor="start" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#263238">  与双讲近端语音保真度</text>
+<rect x="372" y="186" width="262" height="60" rx="7" ry="7" fill="#FFFFFF" stroke="#847391" stroke-width="1.1"/>
+<text x="382.0" y="203.0" text-anchor="start" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#263238">• 强噪声、混响、削波、窄带多失真并发</text>
+<text x="382.0" y="220.0" text-anchor="start" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#263238">• 生成式增强在低信噪比下易产生</text>
+<text x="382.0" y="237.0" text-anchor="start" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#263238">  语义幻觉（内容偏离与音色漂移）</text>
+<rect x="666" y="186" width="262" height="60" rx="7" ry="7" fill="#FFFFFF" stroke="#847391" stroke-width="1.1"/>
+<text x="676.0" y="203.0" text-anchor="start" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#263238">• 长对话说话人数目动态未知且高重叠</text>
+<text x="676.0" y="220.0" text-anchor="start" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#263238">• 仿真—实录存在显著声学域差异</text>
+<text x="676.0" y="237.0" text-anchor="start" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="normal" font-style="normal" fill="#263238">• 分离前端与后端 ASR 优化目标失配</text>
+<rect x="78" y="272" width="262" height="182" rx="8" ry="8" fill="#FFFFFF" stroke="#5C7699" stroke-width="1.4"/>
+<rect x="88" y="282" width="110" height="44" rx="6" ry="6" fill="#E8EEF5" stroke="#5C7699" stroke-width="1.1"/>
+<text x="143.0" y="300.5" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="bold" fill="#334155">分块频域自适应</text>
+<text x="143.0" y="314.0" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">卡尔曼线性滤波</text>
+<line x1="198.0" y1="304.0" x2="214.0" y2="304.0" stroke="#5C7699" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+<rect x="216" y="282" width="114" height="44" rx="6" ry="6" fill="#E8EEF5" stroke="#5C7699" stroke-width="1.1"/>
+<text x="273.0" y="300.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.5" font-weight="bold" fill="#334155">Bark 因果 U-Net</text>
+<text x="273.0" y="313.9" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.8" font-weight="normal" fill="#334155">112维特征+GRU</text>
+<line x1="273.0" y1="326.0" x2="273.0" y2="344.0" stroke="#5C7699" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+<rect x="88" y="346" width="242" height="48" rx="6" ry="6" fill="#EFEBF2" stroke="#847391" stroke-width="1.1" stroke-dasharray="4,3"/>
+<text x="209.0" y="366.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.3" font-weight="bold" fill="#334155">阶段一：❄ WavLM-Large 全层 MSE 约束</text>
+<text x="209.0" y="379.8" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.8" font-weight="normal" fill="#334155">引导 278K 小网络学习语义一致回声抑制</text>
+<line x1="209.0" y1="394.0" x2="209.0" y2="408.0" stroke="#334155" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="88" y="410" width="242" height="36" rx="6" ry="6" fill="#EBF2ED" stroke="#688B74" stroke-width="1.1"/>
+<text x="209.0" y="431.3" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.2" font-weight="bold" fill="#334155">阶段二：Bark 增益微调 + SSL 正则 (零推理开销)</text>
+<rect x="372" y="272" width="262" height="182" rx="8" ry="8" fill="#FFFFFF" stroke="#688B74" stroke-width="1.4"/>
+<rect x="382" y="282" width="128" height="44" rx="6" ry="6" fill="#E8EEF5" stroke="#5C7699" stroke-width="1.1"/>
+<text x="446.0" y="300.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.3" font-weight="bold" fill="#334155">SASLM 语义语言模型</text>
+<text x="446.0" y="313.8" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.8" font-weight="normal" fill="#334155">编码器 + LLaMA 骨干</text>
+<line x1="510.0" y1="304.0" x2="526.0" y2="304.0" stroke="#5C7699" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+<rect x="528" y="282" width="96" height="44" rx="6" ry="6" fill="#EBF2ED" stroke="#688B74" stroke-width="1.1"/>
+<text x="576.0" y="300.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.3" font-weight="bold" fill="#334155">S³ 离散语义</text>
+<text x="576.0" y="313.8" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.8" font-weight="normal" fill="#334155">标记先验 z</text>
+<line x1="576.0" y1="326.0" x2="576.0" y2="344.0" stroke="#688B74" stroke-width="1.4" marker-end="url(#arrow-teal)"/>
+<rect x="382" y="346" width="242" height="48" rx="6" ry="6" fill="#F5EFE8" stroke="#A98467" stroke-width="1.1"/>
+<text x="503.0" y="366.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.3" font-weight="bold" fill="#334155">双路掩码条件训练 (Degrad + Clean Mask)</text>
+<text x="503.0" y="379.8" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.8" font-weight="normal" fill="#334155">破除声学捷径依赖，激活语义先验补全</text>
+<line x1="503.0" y1="394.0" x2="503.0" y2="408.0" stroke="#688B74" stroke-width="1.3" marker-end="url(#arrow-teal)"/>
+<rect x="382" y="410" width="242" height="36" rx="6" ry="6" fill="#EBF2ED" stroke="#688B74" stroke-width="1.1"/>
+<text x="503.0" y="431.3" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.2" font-weight="bold" fill="#334155">DiT + ConvNeXt V2 流匹配 + 可选参考语音</text>
+<rect x="666" y="272" width="262" height="182" rx="8" ry="8" fill="#FFFFFF" stroke="#A98467" stroke-width="1.4"/>
+<rect x="676" y="282" width="242" height="44" rx="6" ry="6" fill="#F5EFE8" stroke="#A98467" stroke-width="1.1"/>
+<text x="797.0" y="300.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.3" font-weight="bold" fill="#334155">大规模多说话人长对话数据仿真链路</text>
+<text x="797.0" y="313.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.6" font-weight="normal" fill="#334155">FireRed-VAD + WeSpeaker 采样 + WebDataset</text>
+<line x1="797.0" y1="326.0" x2="797.0" y2="344.0" stroke="#A98467" stroke-width="1.4" marker-end="url(#arrow-amber)"/>
+<rect x="676" y="346" width="242" height="48" rx="6" ry="6" fill="#E8EEF5" stroke="#5C7699" stroke-width="1.1"/>
+<text x="797.0" y="366.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.3" font-weight="bold" fill="#334155">自回归 Attractor + FiLM 可变数目分离</text>
+<text x="797.0" y="379.8" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.8" font-weight="normal" fill="#334155">说话人日志联合训练 + 实录 MixIT 域自适应</text>
+<line x1="797.0" y1="394.0" x2="797.0" y2="408.0" stroke="#847391" stroke-width="1.3" marker-end="url(#arrow-coral)"/>
+<rect x="676" y="410" width="242" height="36" rx="6" ry="6" fill="#EFEBF2" stroke="#847391" stroke-width="1.1"/>
+<text x="797.0" y="431.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.1" font-weight="bold" fill="#334155">AuT 中间层 KL/MSE + Qwen3-ASR 语义联合微调</text>
+<rect x="78" y="480" width="262" height="52" rx="7" ry="7" fill="#FFFFFF" stroke="#688B74" stroke-width="1.2"/>
+<text x="209.0" y="502.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.3" font-weight="bold" fill="#334155">278K 参数 / 30 MMACs/s（算力仅 DeepVQE-S 1/10）</text>
+<text x="209.0" y="516.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.2" font-weight="normal" fill="#334155">AEC 盲测：ST FE 4.20 / ST NE 3.27 / DT 3.88</text>
+<rect x="372" y="480" width="262" height="52" rx="7" ry="7" fill="#FFFFFF" stroke="#688B74" stroke-width="1.2"/>
+<text x="503.0" y="502.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.3" font-weight="bold" fill="#334155">DNS 无混响：dWER 3.89% / SpeechBERT 0.942</text>
+<text x="503.0" y="516.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.2" font-weight="normal" fill="#334155">低信噪比 HardSet dWER 降至 8.93%，显著抑制幻觉</text>
+<rect x="666" y="480" width="262" height="52" rx="7" ry="7" fill="#FFFFFF" stroke="#688B74" stroke-width="1.2"/>
+<text x="797.0" y="502.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.3" font-weight="bold" fill="#334155">Libri2Mix：相比直接级联相对 WER 下降 22.8%</text>
+<text x="797.0" y="516.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.2" font-weight="normal" fill="#334155">AISHELL-4 / AliMeeting 实录会议 cpCER 显著领先</text>
+<line x1="209.0" y1="540.0" x2="209.0" y2="558.0" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="503.0" y1="540.0" x2="503.0" y2="558.0" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="797.0" y1="540.0" x2="797.0" y2="558.0" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="24" y="560" width="912" height="38" rx="8" ry="8" fill="#334155" stroke="#334155" stroke-width="1.5"/>
+<text x="480.0" y="583.0" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF">面向真实场景的统一赋能：智能座舱语音交互  •  机内与免提全双工通话  •  远程多人长对话会议转写</text>
+</svg>

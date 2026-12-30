@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/>
+  </marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#5C7699"/>
+  </marker>
+  <marker id="arrow-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#688B74"/>
+  </marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#A98467"/>
+  </marker>
+  <marker id="arrow-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#847391"/>
+  </marker>
+</defs>
+<rect width="920" height="340" fill="#FFFFFF"/>
+<rect x="20" y="26" width="116" height="68" rx="8" ry="8" fill="#E8EEF5" stroke="#5C7699" stroke-width="1.5"/>
+<text x="78.0" y="56.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11.5" font-weight="bold" fill="#334155">原始干净语音</text>
+<text x="78.0" y="70.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">单人语料库</text>
+<line x1="136.0" y1="60.0" x2="162.0" y2="60.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="164" y="26" width="110" height="68" rx="8" ry="8" fill="#F5EFE8" stroke="#A98467" stroke-width="1.5"/>
+<text x="219.0" y="56.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11.5" font-weight="bold" fill="#334155">时长清洗</text>
+<text x="219.0" y="70.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">过滤过短/异常</text>
+<line x1="274.0" y1="60.0" x2="300.0" y2="60.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="302" y="26" width="134" height="68" rx="8" ry="8" fill="#F5EFE8" stroke="#A98467" stroke-width="1.5"/>
+<text x="369.0" y="49.9" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11.5" font-weight="bold" fill="#334155">VAD 打标</text>
+<text x="369.0" y="63.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">FireRed-VAD</text>
+<text x="369.0" y="76.9" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">帧级活动区间</text>
+<line x1="436.0" y1="60.0" x2="462.0" y2="60.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="464" y="26" width="152" height="68" rx="8" ry="8" fill="#F5EFE8" stroke="#A98467" stroke-width="1.5"/>
+<text x="540.0" y="49.9" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11.5" font-weight="bold" fill="#334155">声纹相似度计算</text>
+<text x="540.0" y="63.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">WeSpeaker 嵌入</text>
+<text x="540.0" y="76.9" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">按相似度分级</text>
+<line x1="616.0" y1="60.0" x2="642.0" y2="60.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="644" y="26" width="254" height="68" rx="8" ry="8" fill="#F5EFE8" stroke="#A98467" stroke-width="1.5"/>
+<text x="771.0" y="49.9" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11.5" font-weight="bold" fill="#334155">相似说话人采样与同人合并</text>
+<text x="771.0" y="63.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">70%–90% 以 50% 采样；&gt;90% 丢弃</text>
+<text x="771.0" y="76.9" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">构造真实会议“时断时续”交互样例</text>
+<rect x="464" y="126" width="136" height="44" rx="8" ry="8" fill="#E8EEF5" stroke="#5C7699" stroke-width="1.5"/>
+<text x="532.0" y="144.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11" font-weight="bold" fill="#1E293B">噪声数据库</text>
+<text x="532.0" y="157.9" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.8" font-weight="normal" fill="#1E293B">真实环境/会议噪声</text>
+<rect x="616" y="126" width="136" height="44" rx="8" ry="8" fill="#E8EEF5" stroke="#5C7699" stroke-width="1.5"/>
+<text x="684.0" y="144.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11" font-weight="bold" fill="#1E293B">房间冲激响应 RIR 池</text>
+<text x="684.0" y="157.9" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="9.8" font-weight="normal" fill="#1E293B">同房间多位置仿真</text>
+<line x1="826.0" y1="94.0" x2="826.0" y2="212.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 600 148 L 608 148 L 608 188 L 760 188 L 760 212" fill="none" stroke="#5C7699" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+<path d="M 684 170 L 684 180 L 792 180 L 792 212" fill="none" stroke="#5C7699" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+<rect x="672" y="214" width="226" height="96" rx="8" ry="8" fill="#EBF2ED" stroke="#688B74" stroke-width="1.5"/>
+<text x="785.0" y="245.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11.5" font-weight="bold" fill="#334155">电平控制 + 混响 + 噪声混合</text>
+<text x="785.0" y="258.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">SIR / SNR 随机控制</text>
+<text x="785.0" y="272.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">同房间不同位置 RIR 卷积</text>
+<text x="785.0" y="285.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">生成多说话人混合音频</text>
+<line x1="672.0" y1="262.0" x2="636.0" y2="262.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="434" y="214" width="200" height="96" rx="8" ry="8" fill="#F5EFE8" stroke="#A98467" stroke-width="1.5"/>
+<text x="534.0" y="245.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11.5" font-weight="bold" fill="#334155">Diarization 标签映射</text>
+<text x="534.0" y="258.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">VAD 时间戳几何映射</text>
+<text x="534.0" y="272.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">对齐裁剪/拼接/放置偏移</text>
+<text x="534.0" y="285.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">生成 RTTM 日志标签</text>
+<line x1="434.0" y1="262.0" x2="398.0" y2="262.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="224" y="214" width="172" height="96" rx="8" ry="8" fill="#F5EFE8" stroke="#A98467" stroke-width="1.5"/>
+<text x="310.0" y="245.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11.5" font-weight="bold" fill="#334155">WebDataset 分片打包</text>
+<text x="310.0" y="258.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">顺序归档存储</text>
+<text x="310.0" y="272.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">避免海量小文件 I/O</text>
+<text x="310.0" y="285.7" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10" font-weight="normal" fill="#334155">1h 仿真约 100 万条</text>
+<line x1="224.0" y1="262.0" x2="188.0" y2="262.0" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="20" y="214" width="166" height="96" rx="8" ry="8" fill="#EFEBF2" stroke="#847391" stroke-width="1.8"/>
+<text x="103.0" y="244.8" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="11.8" font-weight="bold" fill="#334155">多说话人合成数据集</text>
+<text x="103.0" y="258.6" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.2" font-weight="normal" fill="#334155">• 混合语音 Mixture</text>
+<text x="103.0" y="272.4" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.2" font-weight="normal" fill="#334155">• 各说话人干净音轨</text>
+<text x="103.0" y="286.2" text-anchor="middle" font-family="'Microsoft YaHei', 'SimHei', 'PingFang SC', sans-serif" font-size="10.2" font-weight="normal" fill="#334155">• RTTM 说话人日志</text>
+</svg>

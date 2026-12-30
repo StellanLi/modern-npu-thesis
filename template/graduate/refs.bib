@@ -1,114 +1,685 @@
-%% 研究生学位论文示例参考文献
+%% 硕士学位论文参考文献库（按研究方向系统整理，符合 GB/T 7714 著录规范）
 
-% 期刊
-@article{周融2003,
-  author  = {周融 and 任志国 and 杨尚雷 and 厉星星},
-  title   = {对新形势下毕业设计管理工作的思考与实践},
-  journal = {电气电子教学学报},
-  year    = {2003},
-  volume  = {283},
-  number  = {6},
-  pages   = {107-109}
+%% ==================== 1. 声学回声消除 (AEC) ====================
+
+@article{soo1990mdf,
+  author  = {Soo, J. S. and Pang, K. K.},
+  title   = {Multidelay block frequency domain adaptive filter},
+  journal = {IEEE Transactions on Acoustics, Speech, and Signal Processing},
+  year    = {1990},
+  volume  = {38},
+  number  = {2},
+  pages   = {373-376},
 }
 
-@article{DUBAR2013--,
-  author  = {Dubar, K L. and Mitchell, D A.},
-  title   = {Revealing nature's synthetic potential through the study of ribosomal natural product biosynthesis},
-  journal = {ACS chemical biology},
-  date    = {2013},
+@article{duttweiler2000pnlms,
+  author  = {Duttweiler, Donald L.},
+  title   = {Proportionate normalized least-mean-squares adaptation in echo cancelers},
+  journal = {IEEE Transactions on Speech and Audio Processing},
+  year    = {2000},
   volume  = {8},
-  number  = {1},
-  pages   = {473-487}
+  number  = {5},
+  pages   = {508-518},
 }
 
-% 专著
-@book{图书馆,
-  author    = {刘国钧 and 王连成},
-  title     = {图书馆史研究},
-  address   = {北京},
-  publisher = {高等教育出版社},
-  year      = {1979},
-  pages     = {15-18}
+@inproceedings{bendersky2008nonlinear,
+  author    = {Bendersky, Diego A. and Stokes, Jack W. and Malvar, Henrique S.},
+  title     = {Nonlinear residual acoustic echo suppression for high levels of harmonic distortion},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2008},
+  pages     = {261-264},
 }
 
-% 报纸
-@misc{李大伦1998,
-  mark    = {N},
-  author  = {李大伦},
-  title   = {经济全球化的重要性},
-  journal = {光明日报},
-  year    = {1998-12-27},
-  number  = {3}
+@article{paleologu2013kalman,
+  author  = {Paleologu, Constantin and Benesty, Jacob and Ciochina, Silviu},
+  title   = {Study of the general Kalman filter for echo cancellation},
+  journal = {IEEE Transactions on Audio, Speech, and Language Processing},
+  year    = {2013},
+  volume  = {21},
+  number  = {8},
+  pages   = {1539-1549},
 }
 
-% 会议论文集
-@inproceedings{伍蠡甫,
-  author    = {伍蠡甫},
-  title     = {西方文论选},
-  location  = {上海},
-  publisher = {上海译文出版社},
-  year      = {1979},
-  pages     = {12-17}
+@inproceedings{kuech2014kalman,
+  author    = {Kuech, Fabian and Mabande, Edwin and Enzner, Gerald},
+  title     = {State-space architecture of the partitioned-block-based acoustic echo controller},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2014},
+  pages     = {1295-1299},
 }
 
-@inproceedings{FOURNEY,
-  author    = {M E Fourney},
-  title     = {Advances in holographic photoelasticity},
-  booktitle = {Symposium on Applications of Holography in Mechanics},
-  location  = {New York},
-  publisher = {ASME},
-  year      = {1971},
-  pages     = {17-38}
+@article{ma2020adfrnn,
+  author  = {Ma, Lei and Huang, Hua and Zhao, Pei and Su, Tengrong},
+  title   = {Acoustic echo cancellation by combining adaptive digital filter and recurrent neural network},
+  journal = {arXiv preprint arXiv:2005.09237},
+  year    = {2020},
 }
 
-% 学位论文
-@thesis{张筑生,
-  author      = {张筑生},
-  title       = {微分半动力系统的不变集},
-  address     = {北京},
-  institution = {北京大学数学系数学研究所},
-  year        = {1983},
-  pages       = {1-7}
+@inproceedings{zhang2021ftlstm,
+  author    = {Zhang, Shimin and Kong, Yuxi and Lv, Shubo and Hu, Yanxin and Xie, Lei},
+  title     = {F-T-LSTM based complex network for joint acoustic echo cancellation and speech enhancement},
+  booktitle = {Interspeech},
+  year      = {2021},
+  pages     = {4758-4762},
 }
 
-% 研究报告
-@report{冯西桥1998,
-  author      = {冯西桥},
-  title       = {核反应堆管道和压力容器的LBB分析},
-  location    = {北京},
-  institution = {清华大学核能技术设计研究院},
-  year        = {1997},
-  pages       = {9-10}
+@article{ma2021echofilter,
+  author  = {Ma, Lei and Yang, Song and Gong, Yaguang and Wang, Xihao and Wu, Zhongqin},
+  title   = {EchoFilter: End-to-end neural network for acoustic echo cancellation},
+  journal = {arXiv preprint arXiv:2105.14666},
+  year    = {2021},
 }
 
-% 专利
-@patent{姜锡洲,
-  author   = {姜锡洲},
-  title    = {一种温热外敷药制备方案},
-  location = {中国},
-  number   = {881056073},
-  date     = {1989-07-26}
+@inproceedings{valin2021percepnet,
+  author    = {Valin, Jean-Marc and Tenneti, Srikanth and Helwani, Karim and Isik, Umut and Krishnaswamy, Arvindh},
+  title     = {Low-complexity, real-time joint neural echo control and speech enhancement based on PercepNet},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2021},
+  pages     = {7133-7137},
 }
 
-% 标准
-@standard{gbt16159-1996,
-  number = {GB/T 16159—1996},
-  title  = {汉语拼音正词法基本规则}
+@inproceedings{zhang2022multitask,
+  author    = {Zhang, Shimin and Wang, Ziteng and Sun, Jiayao and Fu, Yihui and Tian, Biao and Fu, Qiang and Xie, Lei},
+  title     = {Multi-task deep residual echo suppression with echo-aware loss},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2022},
+  pages     = {9127-9131},
 }
 
-% 条例
-@misc{科学技术期刊管理办法,
-  author = {中华人民共和国科学技术委员会},
-  title  = {科学技术期刊管理办法},
-  year   = {1991-06-05}
+@inproceedings{purin2022aecmos,
+  author    = {Purin, Marju and Sootla, Sten and Sponza, Mateja and Saabas, Ando and Cutler, Ross},
+  title     = {AECMOS: A speech quality assessment metric for echo impairment},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2022},
+  pages     = {901-905},
 }
 
-% 电子文献
-@misc{中国大学学报论文文摘,
-  usera        = {DB},
-  medium       = {CD},
-  author       = {万锦},
-  title        = {中国大学学报论文文摘（1983—1993）. 英文版},
-  howpublished = {北京: 中国大百科全书出版社},
-  year         = {1996}
+@inproceedings{zhang2023neuralkalman,
+  author    = {Zhang, Yuzhou and Yu, Meng and Zhang, Hao and Yu, Dong and Wang, DeLiang},
+  title     = {NeuralKalman: A learnable Kalman filter for acoustic echo cancellation},
+  booktitle = {IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+  year      = {2023},
+  pages     = {1-7},
+}
+
+@inproceedings{sun2023subband,
+  author    = {Sun, Jing and Luo, Dong and Li, Zhaoyi and Li, Jian and Yu, Jie and Li, Yan},
+  title     = {Multi-task sub-band network for deep residual echo suppression},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2023},
+  pages     = {1-5},
+}
+
+@inproceedings{ristea2023deepvqe,
+  author    = {Ristea, Nicolae-Catalin and Indenbom, Evgenii and Saabas, Ando and Parnamaa, Tanel and Guzvin, Jegor and Cutler, Ross},
+  title     = {DeepVQE: Real time deep voice quality enhancement for joint acoustic echo cancellation, noise suppression and dereverberation},
+  booktitle = {Interspeech},
+  year      = {2023},
+  pages     = {1304-1308},
+}
+
+@inproceedings{shetu2024ulcnet,
+  author    = {Shetu, Shrishti Saha and Desiraju, Naveen Kumar and Aponte, Juan Manuel Martin and Habets, Emanu{\"e}l A. P. and Mabande, Edwin},
+  title     = {A hybrid approach for low-complexity joint acoustic echo and noise reduction},
+  booktitle = {International Workshop on Acoustic Signal Enhancement (IWAENC)},
+  year      = {2024},
+  pages     = {1-5},
+}
+
+@article{shetu2024alignulcnet,
+  author  = {Shetu, Shrishti Saha and Desiraju, Naveen Kumar and Mack, Wolfgang and Habets, Emanu{\"e}l A. P.},
+  title   = {Align-ULCNet: Towards low-complexity and robust acoustic echo and noise reduction},
+  journal = {arXiv preprint arXiv:2402.07512},
+  year    = {2024},
+}
+
+@inproceedings{seidel2024barkaec,
+  author    = {Seidel, Ernst and Mowlaee, Pejman and Fingscheidt, Tim},
+  title     = {Efficient high-performance Bark-scale neural network for residual echo and noise suppression},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2024},
+  pages     = {1-5},
+}
+
+@inproceedings{shankar2024wav2vec2se,
+  author    = {Shankar, R. and Tan, Ke and Xu, Buye and Kumar, Anurag},
+  title     = {A closer look at wav2vec2 embeddings for on-device single-channel speech enhancement},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2024},
+  pages     = {1-5},
+}
+
+@article{cutler2024aecchallenge,
+  author  = {Cutler, Ross and Saabas, Ando and Parnamaa, Tanel and Purin, Marju and Indenbom, Evgenii and Ristea, Nicolae-Catalin and Gu{\v{z}}vin, Jegor and Gamper, Hannes and Braun, Sebastian and Aichner, Robert},
+  title   = {ICASSP 2023 acoustic echo cancellation challenge},
+  journal = {IEEE Open Journal of Signal Processing},
+  year    = {2024},
+  volume  = {5},
+  pages   = {675-685},
+}
+
+@inproceedings{chen2023ultradual,
+  author    = {Chen, Hangting and Yu, Jianwei and Luo, Yi and Gu, Rongzhi and Li, Weihua and Lu, Zhuo and Weng, Chao},
+  title     = {Ultra dual-path compression for joint echo cancellation and noise suppression},
+  booktitle = {Interspeech},
+  year      = {2023},
+  pages     = {1314-1318},
+}
+
+@article{zhu2023vectok,
+  author  = {Zhu, Xinfa and Lv, Yuanjun and Lei, Yi and Li, Tao and He, Wendi and Zhou, Hongbin and Lu, Heng and Xie, Lei},
+  title   = {Vec-Tok Speech: Speech vectorization and tokenization for neural speech generation},
+  journal = {arXiv preprint arXiv:2310.07246},
+  year    = {2023},
+}
+
+@inproceedings{ronneberger2015unet,
+  author    = {Ronneberger, Olaf and Fischer, Philipp and Brox, Thomas},
+  title     = {U-Net: Convolutional networks for biomedical image segmentation},
+  booktitle = {Medical Image Computing and Computer-Assisted Intervention (MICCAI)},
+  year      = {2015},
+  pages     = {234-241},
+}
+
+@inproceedings{ioffe2015bn,
+  author    = {Ioffe, Sergey and Szegedy, Christian},
+  title     = {Batch normalization: Accelerating deep network training by reducing internal covariate shift},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2015},
+  pages     = {448-456},
+}
+
+@inproceedings{clevert2016elu,
+  author    = {Clevert, Djork-Arn{\'e} and Unterthiner, Thomas and Hochreiter, Sepp},
+  title     = {Fast and accurate deep network learning by exponential linear units (ELUs)},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2016},
+}
+
+@inproceedings{kingma2015adam,
+  author    = {Kingma, Diederik P. and Ba, Jimmy},
+  title     = {Adam: A method for stochastic optimization},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2015},
+}
+
+@inproceedings{li2021dns,
+  author    = {Li, Andong and Liu, Wenzhe and Luo, Xiaoxue and Zheng, Chengshi and Li, Xiaodong},
+  title     = {ICASSP 2021 deep noise suppression challenge: Decoupling magnitude and phase optimization with a two-stage deep network},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2021},
+  pages     = {6628-6632},
+}
+
+%% ==================== 2. 语音增强与生成式建模 ====================
+
+@article{ephraim1984mmse,
+  author  = {Ephraim, Yariv and Malah, David},
+  title   = {Speech enhancement using a minimum-mean square error short-time spectral amplitude estimator},
+  journal = {IEEE Transactions on Acoustics, Speech, and Signal Processing},
+  year    = {1984},
+  volume  = {32},
+  number  = {6},
+  pages   = {1109-1121},
+}
+
+@inproceedings{reddy2020dns,
+  author    = {Reddy, Chandan K. A. and Gopal, Vishak and Cutler, Ross and Beyrami, Ebrahim and Cheng, Roger and Dubey, Harishchandra and Matusevych, Sergiy and Aichner, Robert and Aazami, Ashkan and Braun, Sebastian and others},
+  title     = {The Interspeech 2020 deep noise suppression challenge: Datasets, subjective testing framework, and challenge results},
+  booktitle = {Interspeech},
+  year      = {2020},
+  pages     = {2492-2496},
+}
+
+@inproceedings{hu2020dccrn,
+  author    = {Hu, Yanxin and Liu, Yun and Lv, Shubo and Xing, Mengtao and Zhang, Shimin and Fu, Yihui and Wu, Jian and Zhang, Bihong and Xie, Lei},
+  title     = {DCCRN: Deep complex convolution recurrent network for phase-aware speech enhancement},
+  booktitle = {Interspeech},
+  year      = {2020},
+  pages     = {2472-2476},
+}
+
+@inproceedings{fu2022uformer,
+  author    = {Fu, Yihui and Liu, Yun and Li, Jingdong and Luo, Dawei and Lv, Shubo and Jv, Yukai and Xie, Lei},
+  title     = {Uformer: A Unet based dilated complex and real dual-path conformer network for simultaneous speech enhancement and dereverberation},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2022},
+  pages     = {7417-7421},
+}
+
+@inproceedings{liu2022voicefixer,
+  author    = {Liu, Haohe and Liu, Xubo and Kong, Qiuqiang and Tian, Qiao and Zhao, Yan and Wang, DeLiang and Huang, Chuanzeng and Wang, Yuxuan},
+  title     = {VoiceFixer: A unified framework for high-fidelity speech restoration},
+  booktitle = {Interspeech},
+  year      = {2022},
+  pages     = {4232-4236},
+}
+
+@inproceedings{lu2022cdiffuse,
+  author    = {Lu, Yen-Ju and Wang, Zhong-Qiu and Watanabe, Shinji and Richard, Alexander and Yu, Cheng and Tsao, Yu},
+  title     = {Conditional diffusion probabilistic model for speech enhancement},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2022},
+  pages     = {7402-7406},
+}
+
+@article{richter2023sgmse,
+  author  = {Richter, Julius and Welker, Simon and Lemercier, Jean-Marie and Lay, Bunlong and Gerkmann, Timo},
+  title   = {Speech enhancement and dereverberation with diffusion-based generative models},
+  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},
+  year    = {2023},
+  volume  = {31},
+  pages   = {2351-2364},
+}
+
+@inproceedings{tai2023dose,
+  author    = {Tai, Wenxin and Lei, Yue and Zhou, Fan and Trajcevski, Goce and Zhong, Ting},
+  title     = {DOSE: Diffusion dropout with adaptive prior for speech enhancement},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2023},
+  volume    = {36},
+  pages     = {40272-40293},
+}
+
+@inproceedings{wang2023tfgridnet,
+  author    = {Wang, Zhong-Qiu and Cornell, Samuele and Choi, Shukjae and Lee, Younglo and Kim, Byeong-Yeol and Watanabe, Shinji},
+  title     = {TF-GridNet: Making time-frequency domain models great again for monaural speaker separation},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2023},
+  pages     = {1-5},
+}
+
+@inproceedings{rong2024gtcrn,
+  author    = {Rong, Xiaobin and Sun, Tianchi and Zhang, Xu and Hu, Yuxiang and Zhu, Changbao and Lu, Jing},
+  title     = {GTCRN: A speech enhancement model requiring ultralow computational resources},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2024},
+  pages     = {971-975},
+}
+
+@inproceedings{wang2024selm,
+  author    = {Wang, Ziqian and Zhu, Xinfa and Zhang, Zihan and Lv, YuanJun and Jiang, Ning and Zhao, Guoqing and Xie, Lei},
+  title     = {SELM: Speech enhancement using discrete tokens and language models},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2024},
+  pages     = {11561-11565},
+}
+
+@article{zhang2025pguse,
+  author  = {Zhang, Jie and Yan, Haoyin and Li, Xiaofei},
+  title   = {A composite predictive-generative approach to monaural universal speech enhancement},
+  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},
+  year    = {2025},
+  volume  = {33},
+  pages   = {6495-6508},
+}
+
+@inproceedings{yao2025gense,
+  author    = {Yao, Jixun and Liu, Hexin and Chen, Chen and Hu, Yuchen and Chng, Eng Siong and Xie, Lei},
+  title     = {GenSE: Generative speech enhancement via language models using hierarchical modeling},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025},
+}
+
+@article{zhang2025anyenhance,
+  author  = {Zhang, Junan and Yang, Jing and Fang, Zihao and Wang, Yuancheng and Zhang, Zehua and Wang, Zhuo and Fan, Fan and Wu, Zhizheng},
+  title   = {AnyEnhance: A unified generative model with prompt-guidance and self-critic for voice enhancement},
+  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},
+  year    = {2025},
+  volume  = {33},
+  pages   = {3085-3098},
+}
+
+@inproceedings{kang2025llaseg1,
+  author    = {Kang, Boyi and Zhu, Xinfa and Zhang, Zihan and Ye, Zhen and Liu, Mingshuai and Wang, Ziqian and Zhu, Yike and Ma, Guobin and Chen, Jun and Xiao, Longshuai and others},
+  title     = {LLaSE-G1: Incentivizing generalization capability for LLaMA-based speech enhancement},
+  booktitle = {Annual Meeting of the Association for Computational Linguistics (ACL)},
+  year      = {2025},
+  pages     = {13292-13305},
+}
+
+@inproceedings{wang2025flowse,
+  author    = {Wang, Ziqian and Liu, Zikai and Zhu, Xinfa and Zhu, Yike and Liu, Mingshuai and Chen, Jun and Xiao, Longshuai and Weng, Chao and Xie, Lei},
+  title     = {FlowSE: Efficient and high-quality speech enhancement via flow matching},
+  booktitle = {Interspeech},
+  year      = {2025},
+  pages     = {4858-4862},
+}
+
+@inproceedings{lipman2022flow,
+  author    = {Lipman, Yaron and Chen, Ricky T. Q. and Ben-Hamu, Heli and Nickel, Maximilian and Le, Matt},
+  title     = {Flow matching for generative modeling},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2023},
+}
+
+@inproceedings{peebles2023dit,
+  author    = {Peebles, William and Xie, Saining},
+  title     = {Scalable diffusion models with transformers},
+  booktitle = {IEEE/CVF International Conference on Computer Vision (ICCV)},
+  year      = {2023},
+  pages     = {4195-4205},
+}
+
+@inproceedings{le2023voicebox,
+  author    = {Le, Matthew and Vyas, Apoorv and Shi, Bowen and Karrer, Brian and Sari, Leda and Moritz, Rashel and Williamson, Mary and Manohar, Vimal and Adi, Yossi and Mahadeokar, Jay and Hsu, Wei-Ning},
+  title     = {Voicebox: Text-guided multilingual universal speech generation at scale},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2023},
+  volume    = {36},
+  pages     = {14005-14034},
+}
+
+@inproceedings{chen2025f5tts,
+  author    = {Chen, Yushen and Niu, Zhikang and Ma, Ziyang and Deng, Keqi and Wang, Chunhui and Zhao, Jian and Yu, Kai and Chen, Xie},
+  title     = {F5-TTS: A fairytaler that fakes fluent and faithful speech with flow matching},
+  booktitle = {Annual Meeting of the Association for Computational Linguistics (ACL)},
+  year      = {2025},
+  pages     = {6255-6271},
+}
+
+@inproceedings{woo2023convnextv2,
+  author    = {Woo, Sanghyun and Debnath, Shoubhik and Hu, Ronghang and Chen, Xinlei and Liu, Zhuang and Kweon, In So and Xie, Saining},
+  title     = {ConvNeXt V2: Co-designing and scaling ConvNets with masked autoencoders},
+  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2023},
+  pages     = {16133-16142},
+}
+
+@inproceedings{vandenoord2017vqvae,
+  author    = {van den Oord, Aaron and Vinyals, Oriol and Kavukcuoglu, Koray},
+  title     = {Neural discrete representation learning},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2017},
+  volume    = {30},
+  pages     = {6306-6315},
+}
+
+@inproceedings{mentzer2024fsq,
+  author    = {Mentzer, Fabian and Minnen, David and Agustsson, Eirikur and Tschannen, Michael},
+  title     = {Finite scalar quantization: VQ-VAE made simple},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2024},
+}
+
+@inproceedings{he2024emilia,
+  author    = {He, Haorui and Shang, Zengqiang and Wang, Chaoren and Li, Xuyuan and Gu, Yicheng and Hua, Hua and Liu, Liwei and Yang, Chen and Li, Jiaqi and Shi, Peiyang and others},
+  title     = {Emilia: An extensive, multilingual, and diverse speech dataset for large-scale speech generation},
+  booktitle = {IEEE Spoken Language Technology Workshop (SLT)},
+  year      = {2024},
+  pages     = {885-890},
+}
+
+@inproceedings{ko2017rir,
+  author    = {Ko, Tom and Peddinti, Vijayaditya and Povey, Daniel and Seltzer, Michael L. and Khudanpur, Sanjeev},
+  title     = {A study on data augmentation of reverberant speech for robust speech recognition},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2017},
+  pages     = {5220-5224},
+}
+
+@inproceedings{reddy2021dnsmos,
+  author    = {Reddy, Chandan K. A. and Gopal, Vishak and Cutler, Ross},
+  title     = {DNSMOS: A non-intrusive perceptual objective speech quality metric to evaluate noise suppressors},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2021},
+  pages     = {6493-6497},
+}
+
+@inproceedings{mittag2021nisqa,
+  author    = {Mittag, Gabriel and Naderi, Babak and Chehadi, Assmaa and M{\"o}ller, Sebastian},
+  title     = {NISQA: A deep CNN-self-attention model for multidimensional speech quality prediction with crowdsourced datasets},
+  booktitle = {Interspeech},
+  year      = {2021},
+  pages     = {2127-2131},
+}
+
+@inproceedings{saeki2024speechbertscore,
+  author    = {Saeki, Takaaki and Maiti, Soumi and Takamichi, Shinnosuke and Watanabe, Shinji and Saruwatari, Hiroshi},
+  title     = {SpeechBERTScore: Reference-aware automatic evaluation of speech generation leveraging NLP evaluation metrics},
+  booktitle = {Interspeech},
+  year      = {2024},
+  pages     = {4943-4947},
+}
+
+@inproceedings{chen2022wavlmsv,
+  author    = {Chen, Zhengyang and Chen, Sanyuan and Wu, Yu and Qian, Yao and Wang, Chengyi and Liu, Shujie and Qian, Yanmin and Zeng, Michael},
+  title     = {Large-scale self-supervised speech representation learning for automatic speaker verification},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2022},
+  pages     = {6147-6151},
+}
+
+@article{ho2022cfg,
+  author  = {Ho, Jonathan and Salimans, Tim},
+  title   = {Classifier-free diffusion guidance},
+  journal = {arXiv preprint arXiv:2207.12598},
+  year    = {2022},
+}
+
+%% ==================== 3. 多说话人语音分离与长对话识别 ====================
+
+@inproceedings{yu2017pit,
+  author    = {Yu, Dong and Kolb{\ae}k, Morten and Tan, Zheng-Hua and Jensen, Jesper},
+  title     = {Permutation invariant training of deep models for speaker-independent multi-talker speech separation},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2017},
+  pages     = {241-245},
+}
+
+@inproceedings{perez2018film,
+  author    = {Perez, Ethan and Strub, Florian and de Vries, Harm and Dumoulin, Vincent and Courville, Aaron},
+  title     = {FiLM: Visual reasoning with a general conditioning layer},
+  booktitle = {AAAI Conference on Artificial Intelligence (AAAI)},
+  year      = {2018},
+  pages     = {3942-3951},
+}
+
+@article{luo2019convtasnet,
+  author  = {Luo, Yi and Mesgarani, Nima},
+  title   = {Conv-TasNet: Surpassing ideal time-frequency magnitude masking for speech separation},
+  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},
+  year    = {2019},
+  volume  = {27},
+  number  = {8},
+  pages   = {1256-1266},
+}
+
+@inproceedings{takahashi2019orpit,
+  author    = {Takahashi, Naoya and Parthasaarathy, Sudarsanam and Goswami, Nabarun and Mitsufuji, Yuki},
+  title     = {Recursive speech separation for unknown number of speakers},
+  booktitle = {Interspeech},
+  year      = {2019},
+  pages     = {1348-1352},
+}
+
+@inproceedings{luo2020dprnn,
+  author    = {Luo, Yi and Chen, Zhuo and Yoshioka, Takuya},
+  title     = {Dual-path RNN: Efficient long sequence modeling for time-domain single-channel speech separation},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2020},
+  pages     = {46-50},
+}
+
+@inproceedings{horiguchi2020eendeda,
+  author    = {Horiguchi, Shota and Fujita, Yusuke and Watanabe, Shinji and Xue, Yawen and Nagamatsu, Kenji},
+  title     = {End-to-end speaker diarization for an unknown number of speakers with encoder-decoder based attractors},
+  booktitle = {Interspeech},
+  year      = {2020},
+  pages     = {269-273},
+}
+
+@inproceedings{bredin2020pyannote,
+  author    = {Bredin, Herv{\'e} and Yin, Ruiqing and Coria, Juan Manuel and Gelly, Gregory and Korshunov, Pavel and Lavechin, Marvin and Fustes, Diego and Titeux, Hadrien and Bouaziz, Wassim and Gill, Marie-Philippe},
+  title     = {pyannote.audio: Neural building blocks for speaker diarization},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2020},
+  pages     = {7124-7128},
+}
+
+@inproceedings{wisdom2020mixit,
+  author    = {Wisdom, Scott and Tzinis, Efthymios and Erdogan, Hakan and Weiss, Ron J. and Wilson, Kevin and Hershey, John R.},
+  title     = {Unsupervised sound separation using mixture invariant training},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2020},
+  volume    = {33},
+  pages     = {3846-3857},
+}
+
+@inproceedings{subakan2021sepformer,
+  author    = {Subakan, Cem and Ravanelli, Mirco and Cornell, Samuele and Bronzi, Mirko and Zhong, Jianyuan},
+  title     = {Attention is all you need in speech separation},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2021},
+  pages     = {21-25},
+}
+
+@inproceedings{fu2021aishell4,
+  author    = {Fu, Yihui and Cheng, Luyao and Lv, Shubo and Jv, Yukai and Kong, Yuxi and Chen, Zhuo and Hu, Yanxin and Xie, Lei and Wu, Jian and Bu, Hui and Xu, Xin and Du, Jun and Chen, Jingdong},
+  title     = {AISHELL-4: An open source dataset for speech enhancement, separation, recognition and speaker diarization in conference scenario},
+  booktitle = {Interspeech},
+  year      = {2021},
+  pages     = {3665-3669},
+}
+
+@inproceedings{yu2022alimeeting,
+  author    = {Yu, Fan and Zhang, Shiliang and Fu, Yihui and Xie, Lei and Zheng, Siqi and Du, Zhihao and Huang, Weilong and Guo, Pengcheng and Yan, Zhijie and Ma, Bin and Xu, Xin and Bu, Hui},
+  title     = {M2MeT: The ICASSP 2022 multi-channel multi-party meeting transcription challenge},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2022},
+  pages     = {6167-6171},
+}
+
+@inproceedings{gao2022paraformer,
+  author    = {Gao, Zhifu and Zhang, Shiliang and McLoughlin, Ian and Yan, Zhijie},
+  title     = {Paraformer: Fast and accurate parallel transformer for non-autoregressive end-to-end speech recognition},
+  booktitle = {Interspeech},
+  year      = {2022},
+  pages     = {2063-2067},
+}
+
+@inproceedings{zhao2024mossformer2,
+  author    = {Zhao, Shengkui and Ma, Yukun and Ni, Chongjia and Zhang, Chong and Wang, Hao and Nguyen, Trung Hieu and Zhou, Kun and Yip, Jia Qi and Ng, Dianwen and Ma, Bin},
+  title     = {MossFormer2: Combining transformer and RNN-free recurrent network for enhanced time-domain monaural speech separation},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2024},
+  pages     = {10356-10360},
+}
+
+@inproceedings{leroux2019sisnr,
+  author    = {Le Roux, Jonathan and Wisdom, Scott and Erdogan, Hakan and Hershey, John R.},
+  title     = {SDR -- half-baked or well done?},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2019},
+  pages     = {626-630},
+}
+
+@article{cosentino2020librimix,
+  author  = {Cosentino, Joris and Pariente, Manuel and Cornell, Samuele and Deleforge, Antoine and Vincent, Emmanuel},
+  title   = {LibriMix: An open-source dataset for generalizable speech separation},
+  journal = {arXiv preprint arXiv:2005.11262},
+  year    = {2020},
+}
+
+@inproceedings{wang2023wespeaker,
+  author    = {Wang, Hongji and Liang, Chengdong and Wang, Shuai and Chen, Zhengyang and Zhang, Binbin and Xiang, Xu and Deng, Yaolong and Qian, Yanmin},
+  title     = {WeSpeaker: A research and production oriented speaker embedding learning toolkit},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2023},
+  pages     = {1-5},
+}
+
+@inproceedings{vonneumann2023meeteval,
+  author    = {von Neumann, Thilo and Boeddeker, Christoph and Kinoshita, Keisuke and Delcroix, Marc and Haeb-Umbach, Reinhold},
+  title     = {On word error rate definitions and their efficient computation for multi-speaker speech recognition systems},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2023},
+  pages     = {1-5},
+}
+
+@article{hinton2015distilling,
+  author  = {Hinton, Geoffrey and Vinyals, Oriol and Dean, Jeff},
+  title   = {Distilling the knowledge in a neural network},
+  journal = {arXiv preprint arXiv:1503.02531},
+  year    = {2015},
+}
+
+%% ==================== 4. 自监督语音表征与语音语言模型 ====================
+
+@inproceedings{baevski2020wav2vec2,
+  author    = {Baevski, Alexei and Zhou, Yuhao and Mohamed, Abdelrahman and Auli, Michael},
+  title     = {wav2vec 2.0: A framework for self-supervised learning of speech representations},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2020},
+  volume    = {33},
+  pages     = {12449-12460},
+}
+
+@article{hsu2021hubert,
+  author  = {Hsu, Wei-Ning and Bolte, Benjamin and Tsai, Yao-Hung Hubert and Lakhotia, Kushal and Salakhutdinov, Ruslan and Mohamed, Abdelrahman},
+  title   = {HuBERT: Self-supervised speech representation learning by masked prediction of hidden units},
+  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},
+  year    = {2021},
+  volume  = {29},
+  pages   = {3451-3460},
+}
+
+@article{chen2022wavlm,
+  author  = {Chen, Sanyuan and Wang, Chengyi and Chen, Zhengyang and Wu, Yu and Liu, Shujie and Chen, Zhuo and Li, Jinyu and Kanda, Naoyuki and Yoshioka, Takuya and Xiao, Xiong and others},
+  title   = {WavLM: Large-scale self-supervised pre-training for full stack speech processing},
+  journal = {IEEE Journal of Selected Topics in Signal Processing},
+  year    = {2022},
+  volume  = {16},
+  number  = {6},
+  pages   = {1505-1518},
+}
+
+@article{defossez2022encodec,
+  author  = {D{\'e}fossez, Alexandre and Copet, Jade and Synnaeve, Gabriel and Adi, Yossi},
+  title   = {High fidelity neural audio compression},
+  journal = {Transactions on Machine Learning Research (TMLR)},
+  year    = {2023},
+}
+
+@inproceedings{radford2023whisper,
+  author    = {Radford, Alec and Kim, Jong Wook and Xu, Tao and Brockman, Greg and McLeavey, Christine and Sutskever, Ilya},
+  title     = {Robust speech recognition via large-scale weak supervision},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2023},
+  pages     = {28492-28518},
+}
+
+@article{wang2023valle,
+  author  = {Wang, Chengyi and Chen, Sanyuan and Wu, Yu and Zhang, Ziqiang and Zhou, Long and Liu, Shujie and Chen, Zhuo and Liu, Yanqing and Wang, Huaming and Li, Jinyu and He, Lei and Zhao, Sheng and Wei, Furu},
+  title   = {Neural codec language models are zero-shot text to speech synthesizers},
+  journal = {arXiv preprint arXiv:2301.02111},
+  year    = {2023},
+}
+
+@article{chu2023qwenaudio,
+  author  = {Chu, Yunfei and Xu, Jin and Zhou, Xiaohuan and Yang, Qian and Zhang, Shiliang and Yan, Zhijie and Zhou, Chang and Zhou, Jingren},
+  title   = {Qwen-Audio: Advancing universal audio understanding via unified large-scale audio-language models},
+  journal = {arXiv preprint arXiv:2311.07919},
+  year    = {2023},
+}
+
+@inproceedings{tang2024salmonn,
+  author    = {Tang, Changli and Yu, Wenyi and Sun, Guangzhi and Chen, Xianzhao and Tan, Tian and Li, Wei and Lu, Lu and Ma, Zejun and Zhang, Chao},
+  title     = {SALMONN: Towards generic hearing abilities for large language models},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2024},
+}
+
+@article{an2024funaudiollm,
+  author  = {An, Keyu and Chen, Qian and Deng, Chong and Du, Zhihao and Gao, Changfeng and Gao, Zhifu and Gu, Yue and He, Ting and Hu, Hangrui and Hu, Kai and others},
+  title   = {FunAudioLLM: Voice understanding and generation foundation models for natural interaction between humans and LLMs},
+  journal = {arXiv preprint arXiv:2407.04051},
+  year    = {2024},
+}
+
+@article{du2024cosyvoice,
+  author  = {Du, Zhihao and Chen, Qian and Zhang, Shiliang and Hu, Kai and Lu, Heng and Yang, Yexin and Hu, Hangrui and Zheng, Siqi and Gu, Yue and Ma, Ziyang and others},
+  title   = {CosyVoice: A scalable multilingual zero-shot text-to-speech synthesizer based on supervised semantic tokens},
+  journal = {arXiv preprint arXiv:2407.05407},
+  year    = {2024},
 }
